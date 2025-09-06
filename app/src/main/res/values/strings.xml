@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Wallet</string>
+    <string name="sept_2025">Sept 2025</string>
+    <string name="daily">Diario</string>
+    <string name="calendar">Calendario</string>
+    <string name="monthly">Mensual</string>
+    <string name="total">Total</string>
+    <string name="note">Nota</string>
+    <string name="income">Ingresos</string>
+    <string name="expenses">Gastos</string>
+    <string name="balance">Balance</string>
+    <string name="no_data_available">No hay datos disponibles</string>
+    <string name="transactions">Trans.</string>
+    <string name="statistics">Estad.</string>
+    <string name="accounts">Cuentas</string>
+    <string name="more">Más</string>
+</resources>
